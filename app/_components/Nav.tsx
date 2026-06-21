@@ -11,6 +11,7 @@ const TABS = [
   { href: '/projects', label: 'Projects' },
   { href: '/contacts', label: 'Contacts' },
   { href: '/content', label: 'Content' },
+  { href: '/creative', label: 'Creative' },
   { href: '/agents', label: 'Agents' },
 ]
 
